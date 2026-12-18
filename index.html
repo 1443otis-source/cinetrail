@@ -157,7 +157,7 @@ function movieInfoPanel(movie) {
 }
 
 </script>
-<meta name="cinetrail-version" content="1.0.0">
+<meta name="cinetrail-version" content="1.1.0">
 <meta name="theme-color" content="#171226">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -170,10 +170,18 @@ function movieInfoPanel(movie) {
 .installGuide{max-width:min(420px,calc(100vw - 28px));background:#211932;color:#f5f3fa;border:1px solid #514365;border-radius:16px;padding:22px}
 .installGuide::backdrop{background:#0009}.installGuide p{line-height:1.5}.installGuide h2{margin-top:0}
 </style>
-</head>
+<style>.brand{gap:9px}.brandMark{width:42px;height:42px;flex:none}@media(max-width:500px){.brandMark{width:32px;height:32px}.brand{gap:6px}}</style></head>
 <body>
 <header class="top">
-<a class="brand" href="#">CineTrail<span class="dot">.</span></a>
+<a class="brand" href="#" aria-label="CineTrail home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" aria-hidden="true" class="brandMark"><defs>
+    <linearGradient id="tile" x2="1" y2="1"><stop stop-color="#171226"/><stop offset="1" stop-color="#513485"/></linearGradient>
+    <linearGradient id="ribbon" x2="1" y2="1"><stop stop-color="#e5caff"/><stop offset=".55" stop-color="#b291ff"/><stop offset="1" stop-color="#7851ee"/></linearGradient>
+  </defs>
+    <rect width="256" height="256" rx="54" fill="url(#tile)"/>
+    <path d="M190 67C154 35 94 47 64 83 32 122 49 174 80 195 113 218 164 211 191 188L174 169C152 188 116 192 93 174 69 155 65 124 85 98 106 71 151 66 176 85Z" fill="url(#ribbon)"/>
+    <path d="M112 100Q112 94 118 98L163 125Q168 128 163 132L118 159Q112 162 112 156Z" fill="#f4eaff"/>
+    <g fill="#342251"><rect x="111" y="57" width="10" height="6" rx="2" transform="rotate(-12 116 60)"/><rect x="91" y="65" width="10" height="6" rx="2" transform="rotate(-30 96 68)"/><rect x="72" y="80" width="10" height="6" rx="2" transform="rotate(-48 77 83)"/><rect x="60" y="100" width="10" height="6" rx="2" transform="rotate(-66 65 103)"/><rect x="56" y="124" width="10" height="6" rx="2" transform="rotate(85 61 127)"/><rect x="63" y="150" width="10" height="6" rx="2" transform="rotate(60 68 153)"/><rect x="78" y="172" width="10" height="6" rx="2" transform="rotate(40 83 175)"/><rect x="101" y="187" width="10" height="6" rx="2" transform="rotate(18 106 190)"/></g>
+  </svg><span>CineTrail<span class="dot">.</span></span></a>
 <nav><a href="#discover" class="active">Discover</a><button id="savedNav">My list <span id="count">0</span></button></nav>
 <button class="assistantBtn" id="openAssistant">AI Assistant</button>
 </header>
